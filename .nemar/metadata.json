@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Scarpelli, Serena": {},
+    "De Gennaro, Luigi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.14500563.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001800",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001800",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "14.44 GB (82 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted conversion of the DeGennaro_OlderAdults neurophysiology dataset, originally released by Scarpelli and De Gennaro (2023) on figshare. It comprises 40 recordings totaling roughly 175 hours of data from older adults. The dataset is openly shared under a CC-BY-4.0 license for secondary reuse.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "older adults"
+    },
+    {
+      "term": "sleep"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    }
+  ],
+  "source_hash": "4d21d6be5f859e399a213899022de993a21eca247dc9ce8d9784b0f70dd80d7d"
+}
