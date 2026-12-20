@@ -1,10 +1,42 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
+  "description": "Polysomnographic EEG recordings from 40 healthy older adults during undisturbed night sleep, followed by provoked morning awakenings with free dream-recall reports. Awakenings were split evenly between REM and N2 sleep, and reports were categorized as dream experience or no experience. The dataset is a BIDS conversion of Set ID 12 of the Dream EEG and Mentation (DREAM) database.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Scarpelli, Serena": {},
-    "De Gennaro, Luigi": {}
+    "Scarpelli, Serena": {
+      "orcid": "0000-0002-9260-7111"
+    },
+    "De Gennaro, Luigi": {
+      "orcid": "0000-0003-3613-6631"
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "Sleep, REM",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+    },
+    {
+      "term": "older adults"
+    },
+    {
+      "term": "dream recall"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.14500563.v1",
@@ -20,16 +52,28 @@
       "identifier": "https://nemar.org/dataset/nm001800",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci10060343",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fneur.2019.00985",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41467-025-61945-1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "14.44 GB (82 files)"
   ],
@@ -40,24 +84,9 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "A BIDS-formatted conversion of the DeGennaro_OlderAdults neurophysiology dataset, originally released by Scarpelli and De Gennaro (2023) on figshare. It comprises 40 recordings totaling roughly 175 hours of data from older adults. The dataset is openly shared under a CC-BY-4.0 license for secondary reuse.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "older adults"
-    },
-    {
-      "term": "sleep"
-    },
-    {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
-    }
-  ],
-  "source_hash": "4d21d6be5f859e399a213899022de993a21eca247dc9ce8d9784b0f70dd80d7d"
+  "methods_description": "Continuous overnight or late-night polysomnography with 24 EEG channels at 256 Hz, stored in BrainVision format. Participants were awakened from REM and N2 sleep and asked to give a free dream-recall report.",
+  "source_hash": "8a7f1e3a06933abc04f2c7868cfc041076a719e4376d2b7391f9b40bd73613cd"
 }
