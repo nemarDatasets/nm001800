@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
-  "description": "Polysomnographic EEG recordings from 40 healthy older adults during undisturbed night sleep, followed by provoked morning awakenings with free dream-recall reports. Awakenings were split evenly between REM and N2 sleep, and reports were categorized as dream experience or no experience. The dataset is a BIDS conversion of Set ID 12 of the Dream EEG and Mentation (DREAM) database.",
+  "description": "BIDS-EEG conversion of Set ID 12 of the Dream EEG and Mentation (DREAM) database, containing overnight polysomnography EEG from 40 healthy older adults. Participants slept undisturbed and were awakened in the morning to give free dream-recall reports, with awakenings from REM and N2 sleep. The data comprise 40 BrainVision recordings, 24 channels at 256 Hz, totaling about 175 hours.",
+  "methods_description": "Continuous overnight or late-night polysomnography with 21 scalp/mastoid EEG channels plus EMG, EOG and ECG, sampled at 256 Hz. Participants were awakened from REM or N2 sleep and asked for free dream-recall reports.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
     },
     {
-      "term": "older adults"
+      "term": "dream recall"
     },
     {
-      "term": "dream recall"
+      "term": "older adults"
     }
   ],
   "related_identifiers": [
@@ -56,12 +57,12 @@
     {
       "identifier": "10.3390/brainsci10060343",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.3389/fneur.2019.00985",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1038/s41467-025-61945-1",
@@ -87,6 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Continuous overnight or late-night polysomnography with 24 EEG channels at 256 Hz, stored in BrainVision format. Participants were awakened from REM and N2 sleep and asked to give a free dream-recall report.",
-  "source_hash": "8a7f1e3a06933abc04f2c7868cfc041076a719e4376d2b7391f9b40bd73613cd"
+  "source_hash": "a1e6a27c62b26314e784a120afb10d8aea2dc534820898a053b06a5fc0564e0a"
 }
