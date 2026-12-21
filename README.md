@@ -6,7 +6,7 @@ BIDS-EEG conversion of the **Dream EEG and Mentation (DREAM) database Set ID 12 
 
 - **Participants:** 40 healthy older adults (`sub-01`..`sub-40`)
 - **Recordings:** 40 continuous overnight/late-night polysomnography EEG recordings in BrainVision format (`.vhdr`, `.vmrk`, `.eeg`), totaling **175.2627 hours** (`task-task`)
-- **Channels:** 24 channels per recording (`*_channels.tsv`)
+- **Channels:** 24 channels per recording (`*_channels.tsv`): 21 scalp/mastoid EEG channels (`Fp1-A1+A2`, `Fp2-A1+A2`, `F3-A1+A2`, `F4-A1+A2`, `Fz-A1+A2`, `F7-A1+A2`, `F8-A1+A2`, `C3-A1+A2`, `C4-A1+A2`, `Cz-A1+A2`, `P3-A1+A2`, `P4-A1+A2`, `Pz-A1+A2`, `T3-A1+A2`, `T4-A1+A2`, `T5-A1+A2`, `T6-A1+A2`, `O1-A1+A2`, `O2-A1+A2`, `A1-A1+A2`, `A2-A1+A2`) plus 3 polygraphic auxiliary channels (`EMG1+`, `EOG1+`, `ECG1+`, stored with `type=EEG` in `*_channels.tsv` and counted in `EEGChannelCount=24` in `*_eeg.json`)
 - **Sampling rate:** 256 Hz (`*_eeg.json`)
 - **Paradigm:** Undisturbed night sleep PSG with provoked morning awakening and free dream-recall report (50% REM, 50% N2; 45% dream experience, 55% no experience).
 

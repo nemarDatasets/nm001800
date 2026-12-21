@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Documented all 24 channels in README.md (21 EEG channels plus EMG1+, EOG1+, and ECG1+ auxiliary channels typed as EEG in *_channels.tsv and *_eeg.json) and bumped Version to 1.0.2.
+
 1.0.1	2026-12-20
   - Removed upstream DOI from DatasetDOI in dataset_description.json and replaced placeholder ethics exemption with verbatim Sapienza University of Rome Ethics Committee approval (#1128/2016) from Figshare 10.6084/m9.figshare.14500563.v1.
   - Replaced acq_time calendar timestamps with n/a across all 40 sub-*_scans.tsv files.

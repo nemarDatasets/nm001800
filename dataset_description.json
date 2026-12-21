@@ -1,7 +1,7 @@
 {
   "Name": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
