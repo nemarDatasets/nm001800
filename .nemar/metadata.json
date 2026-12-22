@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
-  "description": "BIDS-EEG conversion of Set ID 12 of the Dream EEG and Mentation (DREAM) database, containing overnight polysomnography EEG from 40 healthy older adults. Participants slept undisturbed and were awakened in the morning to give free dream-recall reports, with awakenings from REM and N2 sleep. The data comprise 40 BrainVision recordings, 24 channels at 256 Hz, totaling about 175 hours.",
-  "methods_description": "Continuous overnight or late-night polysomnography with 21 scalp/mastoid EEG channels plus EMG, EOG and ECG, sampled at 256 Hz. Participants were awakened from REM or N2 sleep and asked for free dream-recall reports.",
+  "description": "BIDS-formatted overnight polysomnographic EEG recordings from 40 healthy older adults, with provoked morning awakenings followed by free dream-recall reports. Awakenings were sampled evenly from REM and N2 sleep, yielding both dream experience and no-experience reports. The data total about 175 hours of 24-channel, 256 Hz recordings and come from the DREAM (Dream EEG and Mentation) database, Set ID 12.",
+  "methods_description": "Undisturbed night sleep polysomnography was recorded with 21 scalp/mastoid EEG channels plus EMG, EOG and ECG channels at 256 Hz in BrainVision format. Participants were awakened in the morning from REM or N2 sleep and gave free dream-recall reports.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
     },
     {
-      "term": "dream recall"
+      "term": "older adults"
     },
     {
-      "term": "older adults"
+      "term": "dream recall"
     }
   ],
   "related_identifiers": [
@@ -57,12 +57,12 @@
     {
       "identifier": "10.3390/brainsci10060343",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.3389/fneur.2019.00985",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1038/s41467-025-61945-1",
@@ -88,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a1e6a27c62b26314e784a120afb10d8aea2dc534820898a053b06a5fc0564e0a"
+  "source_hash": "5477db477fb870d0115386a1ac4c3a8bca24bba0b54e84b9b50172c1509451b5"
 }
