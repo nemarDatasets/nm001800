@@ -35,3 +35,8 @@ Source ethics approval and informed consent (verbatim from Figshare `10.6084/m9.
 - `participants.tsv` / `participants.json`: participant table (40 participants).
 - `sub-01/` .. `sub-40/`: 40 continuous 24-channel 256 Hz BrainVision EEG recordings (`eeg/`) and anonymized `*_scans.tsv`.
 - `derivatives/neuralreport/`: automated NeuralReport quality-control summary.
+
+## Recording System and Label Availability
+
+- Recording system: `Manufacturer` is set to `Micromed` across all 40 EEG sidecar JSON files.
+- Participant labels: `participants.tsv` lists `participant_id` only; per-participant sleep-stage and dream-report labels summarized from the source publication are not stored in `participants.tsv`.

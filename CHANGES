@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+	- Added Recording System (Micromed) and Label Availability (participants.tsv contains participant_id only) notes to README.md.
+
 1.0.4	2026-12-26
 	- Corrected Manufacturer from Brain Products to Micromed across all sidecar JSON files and regenerated derivatives/neuralreport/report.html in regular Git.
 
