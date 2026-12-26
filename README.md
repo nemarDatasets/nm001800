@@ -39,4 +39,4 @@ Source ethics approval and informed consent (verbatim from Figshare `10.6084/m9.
 ## Recording System and Label Availability
 
 - Recording system: `Manufacturer` is set to `Micromed` across all 40 EEG sidecar JSON files.
-- Participant labels: `participants.tsv` lists `participant_id` only; per-participant sleep-stage and dream-report labels summarized from the source publication are not stored in `participants.tsv`.
+- Participant labels: `participants.tsv` has six columns; `sex` is filled for all 40 participants (22 M, 18 F), and `age`, `hand`, `weight` and `height` are `n/a`. Per-participant sleep-stage and dream-report labels summarized from the source publication are not stored in `participants.tsv`.
