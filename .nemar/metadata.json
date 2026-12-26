@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
-  "description": "BIDS-formatted overnight polysomnographic EEG recordings from 40 healthy older adults, with provoked morning awakenings followed by free dream-recall reports. Awakenings were sampled evenly from REM and N2 sleep, yielding both dream experience and no-experience reports. The data total about 175 hours of 24-channel, 256 Hz recordings and come from the DREAM (Dream EEG and Mentation) database, Set ID 12.",
-  "methods_description": "Undisturbed night sleep polysomnography was recorded with 21 scalp/mastoid EEG channels plus EMG, EOG and ECG channels at 256 Hz in BrainVision format. Participants were awakened in the morning from REM or N2 sleep and gave free dream-recall reports.",
+  "description": "BIDS-EEG conversion of Set ID 12 of the Dream EEG and Mentation (DREAM) database, containing overnight polysomnography recordings from 40 healthy older adults. Sleep was undisturbed until provoked morning awakenings, after which participants gave free dream-recall reports. Awakenings were split evenly between REM and N2 sleep. Recordings are 24-channel BrainVision EEG sampled at 256 Hz, totaling about 175 hours.",
+  "methods_description": "Overnight polysomnography with 21 scalp/mastoid EEG channels plus EMG, EOG and ECG auxiliary channels, recorded at 256 Hz in BrainVision format. Participants were awakened during REM or N2 sleep and asked to report any dream experience.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
     },
     {
-      "term": "older adults"
+      "term": "dream recall"
     },
     {
-      "term": "dream recall"
+      "term": "older adults"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5477db477fb870d0115386a1ac4c3a8bca24bba0b54e84b9b50172c1509451b5"
+  "source_hash": "24e73f0644c8d07585a2003102aa5b8d73daf6b124089e8ab92bda3f76f43ea9"
 }
