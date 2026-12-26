@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
-  "description": "BIDS-formatted overnight polysomnographic EEG recordings from 40 healthy older adults, drawn from the Dream EEG and Mentation (DREAM) database. Participants underwent undisturbed night sleep followed by provoked morning awakenings (REM and N2) with free dream-recall reports. The dataset supports investigation of the electrophysiological correlates of dream experience in aging.",
-  "methods_description": "Continuous overnight polysomnography recorded with a Micromed system at 256 Hz using 24 channels (21 scalp/mastoid EEG plus EMG, EOG and ECG), stored in BrainVision format. Participants were awakened from REM or N2 sleep and asked to report dream experiences.",
+  "description": "BIDS conversion of Set ID 12 (DeGennaro_OlderAdults) of the Dream EEG and Mentation (DREAM) database. It contains 40 continuous overnight polysomnography EEG recordings (24 channels, 256 Hz, about 175 hours in total) from 40 healthy older adults. Participants were awakened in the morning from REM or N2 sleep and gave free dream-recall reports, which supports study of the neurophysiology of dreaming in aging.",
+  "methods_description": "Undisturbed night sleep was recorded with polysomnography using a Micromed system. The montage had 21 scalp/mastoid EEG channels plus EMG, EOG and ECG channels, sampled at 256 Hz and stored in BrainVision format. Participants were awakened from REM (50%) or N2 (50%) sleep and gave free dream-recall reports.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,7 @@
       "term": "polysomnography"
     },
     {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+      "term": "dreaming"
     },
     {
       "term": "REM sleep"
@@ -88,5 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "95b4b0f16a0d3164758e312a0374d7c240967d506c921db6f00676d175f41cde"
+  "source_hash": "183864a3af34422275734e0ddcad7812daf039f878badb7c24a8fb59bb1c8ccb"
 }
