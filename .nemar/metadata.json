@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
-  "description": "BIDS-EEG conversion of Set ID 12 of the Dream EEG and Mentation (DREAM) database, containing overnight polysomnography recordings from 40 healthy older adults. Sleep was undisturbed until provoked morning awakenings, after which participants gave free dream-recall reports. Awakenings were split evenly between REM and N2 sleep. Recordings are 24-channel BrainVision EEG sampled at 256 Hz, totaling about 175 hours.",
-  "methods_description": "Overnight polysomnography with 21 scalp/mastoid EEG channels plus EMG, EOG and ECG auxiliary channels, recorded at 256 Hz in BrainVision format. Participants were awakened during REM or N2 sleep and asked to report any dream experience.",
+  "description": "BIDS-formatted overnight polysomnographic EEG recordings from 40 healthy older adults, drawn from the Dream EEG and Mentation (DREAM) database. Participants underwent undisturbed night sleep followed by provoked morning awakenings (REM and N2) with free dream-recall reports. The dataset supports investigation of the electrophysiological correlates of dream experience in aging.",
+  "methods_description": "Continuous overnight polysomnography recorded with a Micromed system at 256 Hz using 24 channels (21 scalp/mastoid EEG plus EMG, EOG and ECG), stored in BrainVision format. Participants were awakened from REM or N2 sleep and asked to report dream experiences.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
-      "term": "Sleep, REM",
+      "term": "REM sleep"
+    },
+    {
+      "term": "Aging",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
     },
     {
       "term": "dream recall"
-    },
-    {
-      "term": "older adults"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "24e73f0644c8d07585a2003102aa5b8d73daf6b124089e8ab92bda3f76f43ea9"
+  "source_hash": "95b4b0f16a0d3164758e312a0374d7c240967d506c921db6f00676d175f41cde"
 }
