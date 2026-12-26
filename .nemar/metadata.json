@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_OlderAdults (Scarpelli et al., 2023)",
-  "description": "BIDS conversion of Set ID 12 (DeGennaro_OlderAdults) of the Dream EEG and Mentation (DREAM) database. It contains 40 continuous overnight polysomnography EEG recordings (24 channels, 256 Hz, about 175 hours in total) from 40 healthy older adults. Participants were awakened in the morning from REM or N2 sleep and gave free dream-recall reports, which supports study of the neurophysiology of dreaming in aging.",
-  "methods_description": "Undisturbed night sleep was recorded with polysomnography using a Micromed system. The montage had 21 scalp/mastoid EEG channels plus EMG, EOG and ECG channels, sampled at 256 Hz and stored in BrainVision format. Participants were awakened from REM (50%) or N2 (50%) sleep and gave free dream-recall reports.",
+  "description": "BIDS-formatted polysomnographic EEG recordings from 40 healthy older adults during undisturbed overnight sleep with provoked morning awakenings and free dream-recall reports. The dataset is Set ID 12 of the Dream EEG and Mentation (DREAM) database and contains about 175 hours of 24-channel, 256 Hz BrainVision recordings. Awakenings were split evenly between REM and N2 sleep, supporting research on the electrophysiological correlates of dream experience in aging.",
+  "methods_description": "Continuous overnight polysomnography was recorded with a Micromed system at 256 Hz. The montage had 21 scalp and mastoid EEG channels plus EMG, EOG and ECG auxiliary channels. Participants were awakened in the morning from REM or N2 sleep and gave free dream-recall reports.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,15 +22,17 @@
       "term": "polysomnography"
     },
     {
-      "term": "dreaming"
-    },
-    {
-      "term": "REM sleep"
-    },
-    {
-      "term": "Aging",
+      "term": "Dreams",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "Sleep, REM",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+    },
+    {
+      "term": "older adults"
     },
     {
       "term": "dream recall"
@@ -74,7 +76,7 @@
     "eeg"
   ],
   "sizes": [
-    "14.44 GB (82 files)"
+    "14.44 GB (81 files)"
   ],
   "formats": [
     ".eeg",
@@ -86,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "183864a3af34422275734e0ddcad7812daf039f878badb7c24a8fb59bb1c8ccb"
+  "source_hash": "443f203f13072944bdb081bad9637238abf366a7d2c2f70cd81c4c9f63586380"
 }
